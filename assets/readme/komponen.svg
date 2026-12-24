@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="730" viewBox="0 0 1200 730" role="img" aria-labelledby="t d">
+  <title id="t">Alur komunikasi komponen</title>
+  <desc id="d">Komponen mengirim aksi ke App dan usePages, yang memanggil worker lewat client dan menyimpan draf ke IndexedDB. ExportSheet memakai lib export untuk membuat file.</desc>
+  <defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M1 1l6 3.500L1 8" fill="none" stroke="#10233b" stroke-width="1.800"/></marker></defs>
+  <rect width="1200" height="730" rx="24" fill="#8fc3ec"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" fill="#10233b">
+    <text x="48" y="66" font-size="40" font-weight="800" text-anchor="start">Siapa berbicara dengan siapa</text>
+    <rect x="48" y="104" width="330" height="392" rx="12" fill="#fff"/>
+    <text x="68" y="140" font-size="23" font-weight="700" fill="#10233b">Komponen</text>
+    <text x="68" y="170" font-size="20" fill="#10233b">Home, Camera</text>
+    <text x="68" y="197" font-size="20" fill="#10233b">Rail (daftar halaman)</text>
+    <text x="68" y="224" font-size="20" fill="#10233b">Stage (animasi hasil)</text>
+    <text x="68" y="251" font-size="20" fill="#10233b">Cropper (potong)</text>
+    <text x="68" y="278" font-size="20" fill="#10233b">Inspector (filter, alat)</text>
+    <text x="68" y="305" font-size="20" fill="#10233b">ExportSheet (simpan)</text>
+    <text x="68" y="332" font-size="20" fill="#10233b">ReadSheet (baca teks)</text>
+    <rect x="500" y="104" width="300" height="150" rx="12" fill="#10233b"/>
+    <text x="520" y="140" font-size="23" font-weight="700" fill="#fff">App + usePages</text>
+    <text x="520" y="170" font-size="20" fill="#fff">Halaman, urutan,</text>
+    <text x="520" y="197" font-size="20" fill="#fff">antrean, urungkan</text>
+    <rect x="500" y="344" width="300" height="152" rx="12" fill="#fff"/>
+    <text x="520" y="380" font-size="23" font-weight="700" fill="#10233b">engine/client.ts</text>
+    <text x="520" y="410" font-size="20" fill="#10233b">Panggilan async biasa,</text>
+    <text x="520" y="437" font-size="20" fill="#10233b">dijawab lewat pesan</text>
+    <rect x="890" y="344" width="262" height="152" rx="12" fill="#e2362a"/>
+    <text x="910" y="380" font-size="23" font-weight="700" fill="#fff">engine/worker.ts</text>
+    <text x="910" y="410" font-size="20" fill="#fff">Semua hitungan</text>
+    <text x="910" y="437" font-size="20" fill="#fff">piksel di sini</text>
+    <rect x="890" y="104" width="262" height="150" rx="12" fill="#fff"/>
+    <text x="910" y="140" font-size="23" font-weight="700" fill="#10233b">IndexedDB</text>
+    <text x="910" y="170" font-size="20" fill="#10233b">Draf di browser</text>
+    <rect x="500" y="560" width="300" height="124" rx="12" fill="#fff"/>
+    <text x="520" y="596" font-size="23" font-weight="700" fill="#10233b">lib/export.ts</text>
+    <text x="520" y="626" font-size="20" fill="#10233b">PDF, DOCX, JPG, PNG</text>
+    <rect x="890" y="560" width="262" height="124" rx="12" fill="#fff"/>
+    <text x="910" y="596" font-size="23" font-weight="700" fill="#10233b">Unduhan</text>
+    <text x="910" y="626" font-size="20" fill="#10233b">Browser atau claude.ai</text>
+    <path d="M494 152H388" fill="none" stroke="#10233b" stroke-width="3" marker-end="url(#a)"/>
+    <text x="441" y="138" font-size="19" font-weight="600" text-anchor="middle">props</text>
+    <path d="M382 210h108" fill="none" stroke="#10233b" stroke-width="3" marker-end="url(#a)"/>
+    <text x="436" y="238" font-size="19" font-weight="600" text-anchor="middle">aksi</text>
+    <path d="M650 258v78" fill="none" stroke="#10233b" stroke-width="3" marker-end="url(#a)"/>
+    <text x="664" y="304" font-size="19" font-weight="600" text-anchor="start">scan, measure</text>
+    <path d="M806 152h76" fill="none" stroke="#10233b" stroke-width="3" marker-end="url(#a)"/>
+    <text x="845" y="138" font-size="19" font-weight="600" text-anchor="middle">simpan</text>
+    <path d="M804 396h78" fill="none" stroke="#10233b" stroke-width="3" marker-end="url(#a)"/>
+    <text x="843" y="382" font-size="19" font-weight="600" text-anchor="middle">foto</text>
+    <path d="M886 452h-78" fill="none" stroke="#10233b" stroke-width="3" marker-end="url(#a)"/>
+    <text x="846" y="482" font-size="19" font-weight="600" text-anchor="middle">hasil</text>
+    <path d="M213 500v122h279" fill="none" stroke="#10233b" stroke-width="3" marker-end="url(#a)"/>
+    <text x="352" y="608" font-size="19" font-weight="600" text-anchor="middle">pilih format</text>
+    <path d="M650 556v-52" fill="none" stroke="#10233b" stroke-width="3" marker-end="url(#a)"/>
+    <text x="664" y="536" font-size="19" font-weight="600" text-anchor="start">encode</text>
+    <path d="M804 622h78" fill="none" stroke="#10233b" stroke-width="3" marker-end="url(#a)"/>
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+{
+  // Dipakai `npm run deploy`. Cloudflare Pages juga membacanya saat build dari GitHub.
+  "name": "rectifolia",
+  "compatibility_date": "2026-12-01",
+  "pages_build_output_dir": "./dist"
+}

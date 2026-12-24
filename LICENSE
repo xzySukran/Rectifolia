@@ -1,0 +1,55 @@
+LISENSI RECTIFOLIA, versi 1.0
+
+Hak cipta (c) 2026 Pemilik proyek Rectifolia. Semua hak yang tidak diberikan di
+bawah ini tetap pada pemegang hak cipta.
+
+"Sistem" berarti kode sumber, tampilan, ikon, dan dokumentasi dalam repositori
+ini. "Anda" berarti siapa pun yang memakai Sistem.
+
+1. YANG BOLEH
+   Anda boleh, tanpa biaya:
+   a. memakai dan menjalankan Sistem untuk keperluan pribadi, pendidikan,
+      organisasi, maupun usaha;
+   b. memasang Sistem di server atau perangkat Anda sendiri;
+   c. mempelajari kode sumbernya;
+   d. memiliki sepenuhnya semua dokumen yang Anda hasilkan dengan Sistem.
+
+2. YANG BOLEH DENGAN SYARAT: MENGEMBANGKAN
+   Anda boleh mengubah Sistem dan menyebarkan hasilnya jika seluruh syarat ini
+   dipenuhi:
+   a. perubahannya menambahkan teknologi atau fungsi baru yang nyata, bukan
+      hanya mengganti nama, warna, logo, atau teks;
+   b. pemberitahuan hak cipta dan salinan lisensi ini tetap disertakan;
+   c. atribusi pada pasal 4 tampil di README dan di halaman tentang, kaki
+      halaman, atau tempat lain yang mudah dilihat pengguna;
+   d. Anda menuliskan apa saja yang diubah atau ditambahkan.
+   Hak atas bagian baru yang Anda tulis sendiri tetap milik Anda.
+
+3. YANG DILARANG
+   Anda tidak boleh:
+   a. mengakui Sistem, sebagian atau seluruhnya, sebagai karya Anda sendiri,
+      termasuk untuk tugas kuliah, skripsi, lomba, portofolio, atau klien;
+   b. menghapus, menyamarkan, atau mengganti pemberitahuan hak cipta;
+   c. menerbitkan ulang atau menjual Sistem tanpa pengembangan sebagaimana
+      dimaksud pasal 2;
+   d. memakai nama atau ikon Rectifolia seolah-olah karya turunan Anda adalah versi
+      resmi.
+
+4. BENTUK ATRIBUSI
+   "Dibuat berdasarkan Rectifolia, hak cipta (c) 2026 Pemilik proyek Rectifolia."
+   Sertakan tautan ke repositori asli bila tersedia.
+
+5. KOMPONEN PIHAK KETIGA
+   React, Motion, Lucide, fflate, dan huruf Instrument Sans tunduk pada
+   lisensinya masing-masing. Teks lengkapnya ada di
+   public/THIRD-PARTY-LICENSES.txt. Lisensi ini tidak mengurangi hak yang
+   diberikan oleh lisensi-lisensi tersebut.
+
+6. BERAKHIRNYA IZIN
+   Izin berakhir jika Anda melanggar lisensi ini. Izin pulih dengan sendirinya
+   bila pelanggaran diperbaiki dalam 30 hari sejak Anda mengetahuinya.
+
+7. TANPA JAMINAN
+   Sistem disediakan apa adanya, tanpa jaminan apa pun. Sejauh diizinkan hukum,
+   pemegang hak cipta tidak bertanggung jawab atas kerugian yang timbul dari
+   pemakaian Sistem.

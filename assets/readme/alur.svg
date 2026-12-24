@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="t d">
+  <title id="t">Enam langkah pemindaian</title>
+  <desc id="d">Cari kertas, rapatkan tepi, baca arah, ratakan baris, ambil ulang piksel, bersihkan.</desc>
+  <defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M1 1l6 3.500L1 8" fill="none" stroke="#10233b" stroke-width="1.800"/></marker></defs>
+  <rect width="1200" height="500" rx="24" fill="#8fc3ec"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" fill="#10233b">
+    <text x="48" y="66" font-size="40" font-weight="800" text-anchor="start">Dari foto ke halaman lurus</text>
+    <rect x="48" y="104" width="352" height="160" rx="12" fill="#fff"/>
+    <text x="68" y="140" font-size="23" font-weight="700" fill="#10233b">Cari kertas</text>
+    <text x="68" y="170" font-size="20" fill="#10233b">Garis tepi terkuat</text>
+    <text x="68" y="197" font-size="20" fill="#10233b">disusun jadi segi empat</text>
+    <text x="68" y="242" font-size="18" font-weight="500" text-anchor="start" fill-opacity=".72">detect.ts</text>
+    <circle cx="366" cy="136" r="17" fill="#e2362a"/><text x="366" y="143" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+    <rect x="424" y="104" width="352" height="160" rx="12" fill="#fff"/>
+    <text x="444" y="140" font-size="23" font-weight="700" fill="#10233b">Rapatkan tepi</text>
+    <text x="444" y="170" font-size="20" fill="#10233b">Tiap sisi dicocokkan</text>
+    <text x="444" y="197" font-size="20" fill="#10233b">di resolusi lebih tinggi</text>
+    <text x="444" y="242" font-size="18" font-weight="500" text-anchor="start" fill-opacity=".72">detect.ts</text>
+    <circle cx="742" cy="136" r="17" fill="#e2362a"/><text x="742" y="143" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+    <rect x="800" y="104" width="352" height="160" rx="12" fill="#fff"/>
+    <text x="820" y="140" font-size="23" font-weight="700" fill="#10233b">Baca arah</text>
+    <text x="820" y="170" font-size="20" fill="#10233b">Baris teks memberi tahu</text>
+    <text x="820" y="197" font-size="20" fill="#10233b">atas, bawah, dan miring</text>
+    <text x="820" y="242" font-size="18" font-weight="500" text-anchor="start" fill-opacity=".72">straighten.ts</text>
+    <circle cx="1118" cy="136" r="17" fill="#e2362a"/><text x="1118" y="143" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+    <rect x="48" y="304" width="352" height="160" rx="12" fill="#fff"/>
+    <text x="68" y="340" font-size="23" font-weight="700" fill="#10233b">Ratakan baris</text>
+    <text x="68" y="370" font-size="20" fill="#10233b">Kertas bergelombang</text>
+    <text x="68" y="397" font-size="20" fill="#10233b">diluruskan per baris</text>
+    <text x="68" y="442" font-size="18" font-weight="500" text-anchor="start" fill-opacity=".72">straighten.ts</text>
+    <circle cx="366" cy="336" r="17" fill="#e2362a"/><text x="366" y="343" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+    <rect x="424" y="304" width="352" height="160" rx="12" fill="#fff"/>
+    <text x="444" y="340" font-size="23" font-weight="700" fill="#10233b">Ambil ulang</text>
+    <text x="444" y="370" font-size="20" fill="#10233b">Foto dipindah sekali saja</text>
+    <text x="444" y="397" font-size="20" fill="#10233b">supaya teks tetap tajam</text>
+    <text x="444" y="442" font-size="18" font-weight="500" text-anchor="start" fill-opacity=".72">warp.ts</text>
+    <circle cx="742" cy="336" r="17" fill="#e2362a"/><text x="742" y="343" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+    <rect x="800" y="304" width="352" height="160" rx="12" fill="#fff"/>
+    <text x="820" y="340" font-size="23" font-weight="700" fill="#10233b">Bersihkan</text>
+    <text x="820" y="370" font-size="20" fill="#10233b">Bayangan hilang,</text>
+    <text x="820" y="397" font-size="20" fill="#10233b">tulisan menebal</text>
+    <text x="820" y="442" font-size="18" font-weight="500" text-anchor="start" fill-opacity=".72">clean.ts</text>
+    <circle cx="1118" cy="336" r="17" fill="#e2362a"/><text x="1118" y="343" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+  </g>
+</svg>
